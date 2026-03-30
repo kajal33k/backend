@@ -16,6 +16,13 @@
 
   <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
 
+  <!--  -->
+ <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    
   {{-- <script src="https://cdn.tailwindcss.com"></script> --}}
   <link rel="stylesheet" href="assets/css/style.css" />
 <style>

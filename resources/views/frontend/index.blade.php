@@ -3,65 +3,92 @@
 
     <main class="flex-1">
       <!-- HERO SECTION -->
-  <section id="hero" class="relative overflow-hidden bg-[#FFFFFF] px-6 py-24">
-    
-    <div class="max-w-7xl mx-auto grid items-center gap-16 lg:grid-cols-2">
 
-        <!-- Left Content -->
-        <div class="max-w-xl">
+<section id="hero" class="relative overflow-hidden bg-white px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
 
-            <!-- Badge -->
-            <span   data-aos="fade-down"
-                data-aos-delay="100" class="inline-flex items-center gap-2 rounded-full border border-[#FD5528]  bg-white px-4 py-1 text-xs font-semibold tracking-wider text-[#FD5528] ">
-                17+ Years Building Software
-            </span>
+  <div class="max-w-7xl mx-auto grid items-center gap-12 lg:gap-16 lg:grid-cols-2">
 
-            <!-- Heading -->
-            <h1 data-aos="fade-up"
-                data-aos-delay="200" class="mt-6 text-4xl font-heading font-bold leading-tight text-gray-900 md:text-5xl lg:text-6xl">
-                Building Powerful
-                <span class="text-[#FD5528] ">Software & Digital Platforms</span>
-            </h1>
+    <!-- LEFT CONTENT -->
+    <div class="max-w-xl mx-auto lg:mx-0 text-center lg:text-left">
 
-            <!-- Description -->
-            <p  data-aos="fade-up"
-                data-aos-delay="300" class="mt-6 text-lg leading-relaxed text-gray-600">
-                We are a multidisciplinary team of developers, designers, and strategists crafting scalable technology solutions for startups and enterprises worldwide.
-            </p>
+      <!-- BADGE -->
+      <span 
+        data-aos="fade-down"
+        data-aos-delay="100"
+        class="inline-flex items-center justify-center lg:justify-start 
+               gap-2 rounded-full border border-[#FD5528] bg-white 
+               px-4 py-1 text-[10px] sm:text-xs font-semibold tracking-wider text-[#FD5528]">
+        17+ Years Building Software
+      </span>
 
-            <!-- Buttons -->
-            <div  data-aos="fade-up"
-                data-aos-delay="400" class="mt-8 flex flex-wrap gap-4">
+      <!-- HEADING -->
+      <h1 
+        data-aos="fade-up"
+        data-aos-delay="200"
+        class="mt-5 sm:mt-6 text-3xl sm:text-4xl md:text-5xl lg:text-6xl 
+               font-bold leading-tight text-gray-900">
 
-                <a href="#contact" 
-                   class="inline-flex items-center gap-2 rounded-lg bg-[#FD5528]  px-6 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-[#FD5528]  hover:shadow-lg">
-                    Start Your Project →
-                </a>
+        Building Powerful <br class="hidden sm:block">
 
-                <a href="#portfolio"
-                   class="inline-flex items-center gap-2 rounded-lg border border-gray-300 px-6 py-3 text-sm font-semibold text-gray-700 transition hover:border-[#FD5528]  hover:text-[#FD5528] ">
-                    View Our Work
-                </a>
+        <span class="text-[#FD5528]">
+          Software & Digital Platforms
+        </span>
+      </h1>
 
-            </div>
+      <!-- DESCRIPTION -->
+      <p 
+        data-aos="fade-up"
+        data-aos-delay="300"
+        class="mt-4 sm:mt-6 text-sm sm:text-base md:text-lg leading-relaxed text-gray-600">
 
-        </div>
+        We are a multidisciplinary team of developers, designers, and strategists 
+        crafting scalable technology solutions for startups and enterprises worldwide.
+      </p>
 
+      <!-- BUTTONS -->
+      <div 
+        data-aos="fade-up"
+        data-aos-delay="400"
+        class="mt-6 sm:mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4 
+               justify-center lg:justify-start">
 
-        <!-- Right Image -->
-        <div 
-            data-aos="zoom-in"
-            data-aos-delay="300" class="relative hidden lg:block">
-            <img 
-                src="{{asset('assets/images/img2.png')}}" 
-                alt="Software development illustration"
-                class="w-full "
-            >
-        </div>
+        <a href="#contact"
+           class="inline-flex items-center justify-center gap-2 
+                  rounded-lg bg-[#FD5528] px-6 py-3 text-sm font-semibold text-white 
+                  shadow-md transition hover:bg-orange-600 hover:shadow-lg">
+          Start Your Project →
+        </a>
+
+        <a href="#portfolio"
+           class="inline-flex items-center justify-center gap-2 
+                  rounded-lg border border-gray-300 px-6 py-3 text-sm font-semibold text-gray-700 
+                  transition hover:border-[#FD5528] hover:text-[#FD5528]">
+          View Our Work
+        </a>
+
+      </div>
 
     </div>
 
+    <!-- RIGHT IMAGE -->
+    <div 
+      data-aos="zoom-in"
+      data-aos-delay="300"
+      class="relative mx-auto w-full max-w-md sm:max-w-lg lg:max-w-full">
+
+      <img 
+        src="{{asset('assets/images/img2.png')}}" 
+        alt="Software development illustration"
+        class="w-full h-auto object-contain"
+      >
+
+    </div>
+
+  </div>
+
 </section>
+
+
 <!-- END HERO SECTIOPN -->
 
 <!-- WHO WE ARE-->
@@ -840,107 +867,108 @@
 <!-- END PROCESS SECTION -->
 
 <!-- OUR JOURNEY SECTION -->
-<section class="bg-white text-black py-20">
-  <div class="max-w-5xl mx-auto px-4 text-center mb-16">
-    <h1 class="text-4xl font-bold text-[#FD5528]">
+
+<section class="bg-white text-black py-16 sm:py-20">
+  <div class="max-w-5xl mx-auto px-4 text-center mb-10 sm:mb-16">
+    <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold text-[#FD5528]">
       Our Journey
     </h1>
   </div>
 
-  <div class="relative max-w-4xl mx-auto">
+  <div class="relative max-w-4xl mx-auto px-4">
 
     <!-- Vertical Line -->
-    <div class="absolute left-1/2 transform -translate-x-1/2 w-1 bg-black h-full"></div>
+    <div class="absolute left-1/2 transform -translate-x-1/2 w-1 bg-black h-full hidden md:block"></div>
 
     <!-- Timeline Items -->
-    <div class="space-y-16">
+    <div class="space-y-12 sm:space-y-16">
 
       <!-- ITEM -->
-      <div class="timeline-item opacity-0 translate-y-10 transition-all duration-700 flex items-center justify-between">
+      <div class="timeline-item opacity-0 translate-y-10 transition-all duration-700 flex flex-col md:flex-row items-center justify-between">
         
-        <div class="w-1/2 pr-8 text-right">
-          <div class="bg-[#FD5528] text-white p-5 rounded-xl shadow-lg inline-block">
-            <time class="font-bold text-lg block">2008</time>
-            <p>Backend Coders India began its journey with a passion for building innovative digital solutions.</p>
+        <div class="w-full md:w-1/2 md:pr-8 text-center md:text-right">
+          <div class="bg-[#FD5528] text-white p-4 sm:p-5 rounded-xl shadow-lg inline-block">
+            <time class="font-bold text-base sm:text-lg block">2008</time>
+            <p class="text-sm sm:text-base">Backend Coders India began its journey with a passion for building innovative digital solutions.</p>
           </div>
         </div>
 
-        <div class="w-10 h-10 bg-[#FD5528] rounded-full border-4 border-black z-10"></div>
+        <div class="w-6 h-6 sm:w-8 sm:h-8 bg-[#FD5528] rounded-full border-4 border-black  hidden md:block z-10 my-4 md:my-0"></div>
 
-        <div class="w-1/2 pl-8"></div>
+        <div class="w-full md:w-1/2 md:pl-8"></div>
       </div>
 
       <!-- ITEM -->
-      <div class="timeline-item opacity-0 translate-y-10 transition-all duration-700 flex items-center justify-between">
+      <div class="timeline-item opacity-0 translate-y-10 transition-all duration-700 flex flex-col md:flex-row items-center justify-between">
         
-        <div class="w-1/2 pr-8"></div>
+        <div class="w-full md:w-1/2 md:pr-8"></div>
 
-        <div class="w-10 h-10 bg-[#FD5528] rounded-full border-4 border-black z-10"></div>
+        <div class="w-6 h-6 sm:w-8 sm:h-8 bg-[#FD5528] rounded-full border-4 border-black  hidden md:block z-10 my-4 md:my-0"></div>
 
-        <div class="w-1/2 pl-8">
-          <div class="bg-[#FD5528] text-white p-5 rounded-xl shadow-lg inline-block">
-            <time class="font-bold text-lg block">2012</time>
-              <p>Successfully delivered our first enterprise-grade software, establishing trust with early clients.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- ITEM -->
-      <div class="timeline-item opacity-0 translate-y-10 transition-all duration-700 flex items-center justify-between">
-        
-        <div class="w-1/2 pr-8 text-right">
-          <div class="bg-[#FD5528] text-white p-5 rounded-xl shadow-lg inline-block">
-            <time class="font-bold text-lg block">2016</time>
-            <p>Developed and deployed multiple ERP and POS systems for diverse industries.</p>
-          </div>
-        </div>
-
-        <div class="w-10 h-10 bg-[#FD5528] rounded-full border-4 border-black z-10"></div>
-
-        <div class="w-1/2 pl-8"></div>
-      </div>
-
-      <!-- ITEM -->
-      <div class="timeline-item opacity-0 translate-y-10 transition-all duration-700 flex items-center justify-between">
-        
-        <div class="w-1/2 pr-8"></div>
-
-        <div class="w-10 h-10 bg-[#FD5528] rounded-full border-4 border-black z-10"></div>
-
-        <div class="w-1/2 pl-8">
-          <div class="bg-[#FD5528] text-white p-5 rounded-xl shadow-lg inline-block">
-            <time class="font-bold text-lg block">2020</time>
-            <p>Expanded our team and service offerings to include web, mobile, and SaaS platforms.</p>
+        <div class="w-full md:w-1/2 md:pl-8 text-center md:text-left">
+          <div class="bg-[#FD5528] text-white p-4 sm:p-5 rounded-xl shadow-lg inline-block">
+            <time class="font-bold text-base sm:text-lg block">2012</time>
+            <p class="text-sm sm:text-base">Successfully delivered our first enterprise-grade software.</p>
           </div>
         </div>
       </div>
 
       <!-- ITEM -->
-      <div class="timeline-item opacity-0 translate-y-10 transition-all duration-700 flex items-center justify-between">
+      <div class="timeline-item opacity-0 translate-y-10 transition-all duration-700 flex flex-col md:flex-row items-center justify-between">
         
-        <div class="w-1/2 pr-8 text-right">
-          <div class="bg-[#FD5528] text-white p-5 rounded-xl shadow-lg inline-block">
-            <time class="font-bold text-lg block">2024</time>
-        <p>Partnered with global clients and startups, delivering scalable and high-performance solutions.</p>
+        <div class="w-full md:w-1/2 md:pr-8 text-center md:text-right">
+          <div class="bg-[#FD5528] text-white p-4 sm:p-5 rounded-xl shadow-lg inline-block">
+            <time class="font-bold text-base sm:text-lg block">2016</time>
+            <p class="text-sm sm:text-base">Developed ERP and POS systems for multiple industries.</p>
           </div>
         </div>
 
-        <div class="w-10 h-10 bg-[#FD5528] rounded-full border-4 border-black z-10"></div>
+        <div class="w-6 h-6 sm:w-8 sm:h-8 bg-[#FD5528] rounded-full border-4 border-black  hidden md:block z-10 my-4 md:my-0"></div>
 
-        <div class="w-1/2 pl-8"></div>
+        <div class="w-full md:w-1/2 md:pl-8"></div>
       </div>
 
       <!-- ITEM -->
-      <div class="timeline-item opacity-0 translate-y-10 transition-all duration-700 flex items-center justify-between">
+      <div class="timeline-item opacity-0 translate-y-10 transition-all duration-700 flex flex-col md:flex-row items-center justify-between">
         
-        <div class="w-1/2 pr-8"></div>
+        <div class="w-full md:w-1/2 md:pr-8"></div>
 
-        <div class="w-10 h-10 bg-[#FD5528] rounded-full border-4 border-black z-10"></div>
+        <div class="w-6 h-6 sm:w-8 sm:h-8 bg-[#FD5528] rounded-full border-4 border-black  hidden md:block z-10 my-4 md:my-0"></div>
 
-        <div class="w-1/2 pl-8">
-          <div class="bg-[#FD5528] text-white p-5 rounded-xl shadow-lg inline-block">
-            <time class="font-bold text-lg block">2026</time>
-         <p>Driving innovation at scale, empowering businesses worldwide with cutting-edge technology.</p>
+        <div class="w-full md:w-1/2 md:pl-8 text-center md:text-left">
+          <div class="bg-[#FD5528] text-white p-4 sm:p-5 rounded-xl shadow-lg inline-block">
+            <time class="font-bold text-base sm:text-lg block">2020</time>
+            <p class="text-sm sm:text-base">Expanded into web, mobile, and SaaS platforms.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ITEM -->
+      <div class="timeline-item opacity-0 translate-y-10 transition-all duration-700 flex flex-col md:flex-row items-center justify-between">
+        
+        <div class="w-full md:w-1/2 md:pr-8 text-center md:text-right">
+          <div class="bg-[#FD5528] text-white p-4 sm:p-5 rounded-xl shadow-lg inline-block">
+            <time class="font-bold text-base sm:text-lg block">2024</time>
+            <p class="text-sm sm:text-base">Partnered with global clients delivering scalable solutions.</p>
+          </div>
+        </div>
+
+        <div class="w-6 h-6 sm:w-8 sm:h-8 bg-[#FD5528] rounded-full border-4 border-black  hidden md:block z-10 my-4 md:my-0"></div>
+
+        <div class="w-full md:w-1/2 md:pl-8"></div>
+      </div>
+
+      <!-- ITEM -->
+      <div class="timeline-item opacity-0 translate-y-10 transition-all duration-700 flex flex-col md:flex-row items-center justify-between">
+        
+        <div class="w-full md:w-1/2 md:pr-8"></div>
+
+        <div class="w-6 h-6 sm:w-8 sm:h-8 bg-[#FD5528] rounded-full border-4 border-black  hidden md:block z-10 my-4 md:my-0"></div>
+
+        <div class="w-full md:w-1/2 md:pl-8 text-center md:text-left">
+          <div class="bg-[#FD5528] text-white p-4 sm:p-5 rounded-xl shadow-lg inline-block">
+            <time class="font-bold text-base sm:text-lg block">2026</time>
+            <p class="text-sm sm:text-base">Driving innovation globally with cutting-edge technology.</p>
           </div>
         </div>
       </div>
@@ -948,6 +976,8 @@
     </div>
   </div>
 </section>
+
+
 <!-- END OUR JOURNEY SECTION -->
 
 <!-- why choose us -->
@@ -1180,55 +1210,83 @@
 <!-- END DEVELOPER CODE -->
 
 <!-- BLOG -->
-<section id="blog" class="bg-white px-6 py-24">
 
-  <div class="max-w-6xl mx-auto ">
+<section id="blog" class="bg-white px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
 
-    <div  class="text-center">
+  <div class="max-w-7xl mx-auto">
 
-      <p class="text-xs font-semibold uppercase tracking-[0.35em] text-[#FD5528] ">
+    <!-- HEADER -->
+    <div class="text-center max-w-2xl mx-auto">
+
+      <p class="text-[10px] sm:text-xs font-semibold uppercase tracking-[0.35em] text-[#FD5528]">
         Blog
       </p>
 
-      <h2 class="mt-4 text-3xl font-bold text-gray-900 md:text-4xl">
+      <h2 class="mt-3 sm:mt-4 text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
         Insights & Updates
       </h2>
 
+      <p class="mt-3 text-sm sm:text-base text-gray-500">
+        Stay updated with our latest insights on development, design, and scalable systems.
+      </p>
+
     </div>
 
-    <div class="mt-16 grid gap-8 md:grid-cols-2">
+    <!-- GRID -->
+    <div class="mt-10 sm:mt-12 lg:mt-16 grid gap-6 sm:gap-8 grid-cols-1 md:grid-cols-2">
 
-      <article    data-aos="fade-left"
-      data-aos-delay="200" class="group rounded-2xl border border-gray-200 bg-white p-7 shadow-sm transition hover:shadow-xl shadow-[#FD5528]  hover:shadow-[#f9b5a0]  hover:-translate-y-0.5">
+      <!-- CARD -->
+      <article 
+        data-aos="fade-up"
+        class="group rounded-2xl border border-gray-200 bg-white p-5 sm:p-6 lg:p-7 
+               shadow-sm transition duration-300 
+               hover:shadow-lg hover:shadow-[#FD5528]/20 
+               hover:-translate-y-1">
 
-        <p class="text-xs font-semibold uppercase tracking-[0.35em] text-[#FD5528] ">
+        <p class="text-[10px] sm:text-xs font-semibold uppercase tracking-[0.35em] text-[#FD5528]">
           Build
         </p>
 
-        <h3 class="mt-3 text-xl font-semibold text-gray-900">
+        <h3 class="mt-3 text-lg sm:text-xl font-semibold text-gray-900 leading-snug group-hover:text-[#FD5528] transition">
           Navigating Multi-Tenant SaaS Architecture
         </h3>
 
-        <p class="mt-3 text-sm text-gray-600">
+        <p class="mt-3 text-sm sm:text-base text-gray-600">
           How we layer identity, data models, and CI/CD to launch scalable SaaS platforms.
         </p>
 
+        <!-- CTA -->
+        <div class="mt-4 flex items-center text-sm font-medium text-[#FD5528] opacity-0 group-hover:opacity-100 transition">
+          Read More →
+        </div>
+
       </article>
 
-      <article    data-aos="fade-right"
-      data-aos-delay="200" class="group rounded-2xl border border-gray-200 bg-white p-7 shadow-sm transition hover:shadow-xl shadow-[#FD5528]  hover:shadow-[#f9b5a0]  hover:-translate-y-0.5">
+      <!-- CARD -->
+      <article 
+        data-aos="fade-up"
+        data-aos-delay="150"
+        class="group rounded-2xl border border-gray-200 bg-white p-5 sm:p-6 lg:p-7 
+               shadow-sm transition duration-300 
+               hover:shadow-lg hover:shadow-[#FD5528]/20 
+               hover:-translate-y-1">
 
-        <p class="text-xs font-semibold uppercase tracking-[0.35em] text-[#FD5528] ">
+        <p class="text-[10px] sm:text-xs font-semibold uppercase tracking-[0.35em] text-[#FD5528]">
           Design
         </p>
 
-        <h3 class="mt-3 text-xl font-semibold text-gray-900">
+        <h3 class="mt-3 text-lg sm:text-xl font-semibold text-gray-900 leading-snug group-hover:text-[#FD5528] transition">
           Design Systems for Unpredictable Growth
         </h3>
 
-        <p class="mt-3 text-sm text-gray-600">
+        <p class="mt-3 text-sm sm:text-base text-gray-600">
           Crafting component libraries that balance design quality with developer efficiency.
         </p>
+
+        <!-- CTA -->
+        <div class="mt-4 flex items-center text-sm font-medium text-[#FD5528] opacity-0 group-hover:opacity-100 transition">
+          Read More →
+        </div>
 
       </article>
 
@@ -1237,10 +1295,12 @@
   </div>
 
 </section>
+
+
 <!-- END BLOG -->
 
 <!-- CTA BTN -->
-<section class="bg-[#1f4e9d] px-6 py-20 text-center">
+<section class="bg-[#F44918] px-6 py-20 text-center">
 
     <div class="max-w-3xl mx-auto">
 
@@ -1253,7 +1313,7 @@
       </p>
 
       <a href="#contact"
-        class="inline-flex items-center gap-2 mt-8 bg-[#FD5528]  hover:bg-[#FD5528]  text-white px-8 py-3 rounded-md font-semibold transition">
+        class="inline-flex items-center gap-2 mt-8 bg-white   text-[#FD5528] px-8 py-3 rounded-md font-semibold transition">
 
         Start Your Project →
       </a>

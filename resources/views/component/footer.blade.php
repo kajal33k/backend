@@ -59,17 +59,17 @@
 
       <ul class="space-y-3 text-sm">
         <li class="flex items-start gap-2">
-            <img src="https://img.icons8.com/?size=100&id=59830&format=png&color=FD5528" alt="" class="h-8 w-8">
+            <img src="https://img.icons8.com/?size=100&id=59830&format=png&color=F44918" alt="" class="h-8 w-8">
         11/42, Krishna Nagar, Kanpur, UP 208007
         </li>
 
         <li class="flex items-center gap-2">
-        <img src="https://img.icons8.com/?size=100&id=BBf95mK0q8NH&format=png&color=FD5528" alt="" class="h-8 w-8">
+        <img src="https://img.icons8.com/?size=100&id=BBf95mK0q8NH&format=png&color=F44918" alt="" class="h-8 w-8">
         +91 914 0092 133
         </li>
 
         <li class="flex items-center gap-2">
-        <img src="https://img.icons8.com/?size=100&id=6mtfF8X7F8eV&format=png&color=FD5528" alt="" class=" h-8 w-8">  
+        <img src="https://img.icons8.com/?size=100&id=6mtfF8X7F8eV&format=png&color=F44918" alt="" class=" h-8 w-8">  
         info@backendcoderindia.com
         </li>
       </ul>

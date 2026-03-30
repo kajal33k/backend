@@ -16,31 +16,32 @@
                 Overview
             </a>
 
-            <a href="#who-we-are" class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
+            <a href="{{ route('frontend.about') }}" class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
                 Company
             </a>
 
-            <a href="#services" class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
+            <a href="{{ route('frontend.service') }}" class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
                 Solutions
             </a>
 
-            <a href="#portfolio" class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
+            <a href="{{ route('frontend.project') }}" class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
                 Architecture
             </a>
 
-            <a href="#process" class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
+            <a href="{{ route('frontend.process') }}" class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
                 Case Studies
             </a>
 
-            <a href="#technologies" class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
+            <a href="{{route('frontend.techstack')}}"
+               class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
                 Tech Stack
             </a>
 
-            <a href="#blog" class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
+            <a href="{{ route('frontend.career') }}" class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
                 Insights
             </a>
 
-            <a href="#contact" class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
+            <a href="{{ route('frontend.contact') }}" class="nav-link px-3 py-2 rounded-md text-white hover:bg-orange-50 hover:text-[#FD5528] transition">
                 ping us
             </a>
 
@@ -48,7 +49,7 @@
 
         <!-- CTA Button -->
         <div class="hidden lg:flex">
-            <a href="#contact"
+            <a href="{{ route('frontend.contact') }}"
                class="rounded-lg bg-[#FD5528] px-5 py-2 text-sm font-semibold text-white shadow-md transition hover:bg-orange-600">
                 Initialize 
             </a>
@@ -68,17 +69,17 @@
 
         <div class="flex flex-col gap-1 px-6 py-4 text-sm">
 
-            <a href="#hero" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Overview</a>
-            <a href="#who-we-are" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Company</a>
-            <a href="#services" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Solutions</a>
-            <a href="#portfolio" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Architecture</a>
-            <a href="#process" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Case Studies</a>
+            <a href="{{ route('frontend.index') }}" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Overview</a>
+            <a href="{{ route('frontend.about') }}" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Company</a>
+            <a href="{{ route('frontend.service') }}" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Solutions</a>
+            <a href="{{ route('frontend.project') }}" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Architecture</a>
+            <a href="{{ route('frontend.project') }}" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Case Studies</a>
             <a href="#technologies" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Tech Stack</a>
             <a href="#blog" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Insights</a>
-            <a href="#contact" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Ping us</a>
+            <a href="{{ route('frontend.contact') }}" class="nav-link rounded-md px-3 py-2 text-black hover:bg-orange-50">Ping us</a>
          <!-- CTA Button -->
         <div class=" lg:hidden md:hidden block:flex py-2">
-            <a href="#"
+            <a href="{{ route('frontend.contact') }}"
                class=" bg-[#FD5528] px-4 py-2 text-xs text-white hover:bg-orange-600">
                 Initialize 
             </a>

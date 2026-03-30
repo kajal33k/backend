@@ -17,4 +17,25 @@ class HomeController extends Controller
     public function service(){
         return view('frontend.service');
     }
+
+     public function project(){
+        return view('frontend.project');
+    }
+
+    public function contact(){
+            return view('frontend.contact');
+    }
+
+    public function process(){
+            return view('frontend.process');
+    }
+
+    public function techstack(){
+            return view('frontend.techstack');
+    }
+
+    public function career(){
+            return view('frontend.career');
+    }
+
 }

@@ -106,7 +106,7 @@
           <img src="https://img.icons8.com/?size=100&id=lEDHtWo9fVxM&format=png&color=FFFFFF" alt="">
         </div>
 
-        <p class="text-xs uppercase tracking-[0.4em] text-[#FD5528]">
+        <p class="text-xs uppercase tracking-[0.4em] text-[#F44918]">
           Mission
         </p>
 
@@ -128,11 +128,11 @@
         <div class="absolute -bottom-8 -left-8 w-56 h-56 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
 
         <!-- Icon -->
-        <div class="w-14 h-14 flex items-center justify-center bg-[#FD5528] text-white rounded-xl mb-6 shadow-md">
+        <div class="w-14 h-14 flex items-center justify-center bg-[#F44918] text-white rounded-xl mb-6 shadow-md">
           <img src="https://img.icons8.com/?size=100&id=cEcenq1dEbND&format=png&color=FFFFFF" alt="">
         </div>
 
-        <p class="text-xs uppercase tracking-[0.4em] text-primary">
+        <p class="text-xs uppercase tracking-[0.4em] text-[#F44918]">
           Vision
         </p>
 
@@ -159,7 +159,7 @@
     <!-- Heading -->
     <div class="text-center mb-16" data-aos="fade-up">
       <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900">
-        Our <span class="text-orange-500">Values</span>
+        Our <span class="text-[#F44918]">Values</span>
       </h2>
       <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
         The principles that drive everything we do and shape how we build impactful technology.
@@ -175,11 +175,11 @@
 
         <div class="absolute -top-6 -right-6 w-40 h-40 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
 
-        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-xl mb-5 shadow">
-          🤝
+        <div class="w-12 h-12 flex items-center justify-center bg-white text-[#F44918] p-2 rounded-xl mb-5 shadow">
+          <img src="https://img.icons8.com/?size=100&id=7761&format=png&color=f44918" alt="">
         </div>
 
-        <h3 class="text-xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+        <h3 class="text-xl font-bold text-gray-900 group-hover:text-[#F44918] transition">
           Collaboration
         </h3>
 
@@ -194,11 +194,11 @@
 
         <div class="absolute -bottom-6 -left-6 w-40 h-40 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
 
-        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-xl mb-5 shadow">
-          💡
+        <div class="w-12 h-12 flex items-center justify-center bg-white text-[#F44918] p-2 rounded-xl mb-5 shadow">
+          <img src="https://img.icons8.com/?size=100&id=7254&format=png&color=f44918" alt="">
         </div>
 
-        <h3 class="text-xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+        <h3 class="text-xl font-bold text-gray-900 group-hover:text-[#F44918] transition">
           Innovation
         </h3>
 
@@ -213,11 +213,11 @@
 
         <div class="absolute -top-6 -left-6 w-40 h-40 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
 
-        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-xl mb-5 shadow">
-          ⚙️
+        <div class="w-12 h-12 flex items-center justify-center bg-white text-[#F44918] p-2 rounded-xl mb-5 shadow">
+          <img src="https://img.icons8.com/?size=100&id=F3LB4iv8tzA5&format=png&color=f44918" alt="">
         </div>
 
-        <h3 class="text-xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+        <h3 class="text-xl font-bold text-gray-900 group-hover:text-[#F44918] transition">
           Engineering Mindset
         </h3>
 
@@ -232,11 +232,11 @@
 
         <div class="absolute -bottom-6 -right-6 w-40 h-40 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
 
-        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-xl mb-5 shadow">
-          📚
+        <div class="w-12 h-12 flex items-center justify-center bg-white text-[#F44918] p-2 rounded-xl mb-5 shadow">
+          <img src="https://img.icons8.com/?size=100&id=58586&format=png&color=f44918" alt="">
         </div>
 
-        <h3 class="text-xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+        <h3 class="text-xl font-bold text-gray-900 group-hover:text-[#F44918] transition">
           Continuous Learning
         </h3>
 
@@ -251,11 +251,11 @@
 
         <div class="absolute -top-6 -right-6 w-40 h-40 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
 
-        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-xl mb-5 shadow">
-          🚀
+        <div class="w-12 h-12 flex items-center justify-center bg-white text-[#F44918] p-2 rounded-xl mb-5 shadow">
+          <img src="https://img.icons8.com/?size=100&id=48420&format=png&color=f44918" alt="">
         </div>
 
-        <h3 class="text-xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+        <h3 class="text-xl font-bold text-gray-900 group-hover:text-[#F44918] transition">
           Growth Driven
         </h3>
 
@@ -270,11 +270,11 @@
 
         <div class="absolute -bottom-6 -left-6 w-40 h-40 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
 
-        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-xl mb-5 shadow">
-          🔒
+        <div class="w-12 h-12 flex items-center justify-center bg-white text-[#F44918] p-2 rounded-xl mb-5 shadow">
+          <img src="https://img.icons8.com/?size=100&id=ILBgHeuGop5l&format=png&color=f44918" alt="">
         </div>
 
-        <h3 class="text-xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+        <h3 class="text-xl font-bold text-gray-900 group-hover:text-[#F44918] transition">
           Reliability
         </h3>
 
@@ -287,9 +287,9 @@
 
   </div>
 </section>
-{{--  --}}
 
-      {{-- <section class="px-4 py-16 md:py-20 bg-slate-50" data-aos="fade-up">
+
+      <!-- <section class="px-4 py-16 md:py-20 bg-slate-50" data-aos="fade-up">
         <div class="max-w-6xl mx-auto grid gap-10 md:grid-cols-2">
           <div>
             <p class="text-xs uppercase tracking-[0.4em] text-slate-400">Engineering mindset</p>
@@ -396,20 +396,20 @@
             </div>
           </div>
         </div>
-      </section> --}}
+      </section>  -->
 
-{{--  --}}
+<!-- Collaboration Culture -->
 <section class="py-20 bg-gradient-to-b from-gray-50 to-white">
   <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
 
     <!-- LEFT -->
     <div data-aos="fade-right">
-      <p class="text-xs uppercase tracking-[0.4em] text-gray-400">
+      <p class="text-xs uppercase tracking-[0.4em] text-[#F44918]">
         Engineering Mindset
       </p>
 
       <h2 class="mt-4 text-3xl md:text-4xl font-extrabold text-gray-900">
-        Engineering culture meets <span class="text-orange-500">product thinking</span>
+        Engineering culture meets <span class="text-[#F44918]">product thinking</span>
       </h2>
 
       <p class="mt-4 text-gray-600 leading-relaxed">
@@ -431,11 +431,11 @@
       <!-- Glow -->
       <div class="absolute -top-8 -right-8 w-60 h-60 bg-orange-100 blur-3xl opacity-40 group-hover:scale-110 transition"></div>
 
-      <p class="text-xs uppercase tracking-[0.4em] text-gray-400">
+      <p class="text-xs uppercase tracking-[0.4em] text-[#F44918]">
         Collaboration Culture
       </p>
 
-      <h3 class="mt-3 text-2xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+      <h3 class="mt-3 text-2xl font-bold text-gray-900 group-hover:text-[#F44918] transition">
         We ship in close partnership
       </h3>
 
@@ -462,7 +462,7 @@
     <!-- Heading -->
     <div class="text-center mb-16" data-aos="fade-up">
       <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900">
-        Our <span class="text-orange-500">Journey</span>
+        Our <span class="text-[#F44918]">Journey</span>
       </h2>
       <p class="text-gray-500 mt-4">
         17+ years of building scalable backend systems
@@ -474,7 +474,7 @@
 
       <!-- Item -->
       <div class="flex gap-6 items-start" data-aos="fade-right">
-        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-full font-bold shadow-lg">1</div>
+        <div class="w-12 h-12 flex items-center justify-center bg-[#F44918] text-white rounded-full font-bold shadow-lg">1</div>
         <div>
           <h4 class="text-lg font-semibold text-gray-900">Company Founded</h4>
           <p class="text-gray-600 text-sm mt-1">Started as backend consultancy.</p>
@@ -482,7 +482,7 @@
       </div>
 
       <div class="flex gap-6 items-start" data-aos="fade-right" data-aos-delay="100">
-        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-full font-bold shadow-lg">2</div>
+        <div class="w-12 h-12 flex items-center justify-center bg-[#F44918] text-white rounded-full font-bold shadow-lg">2</div>
         <div>
           <h4 class="text-lg font-semibold text-gray-900">Enterprise Platform</h4>
           <p class="text-gray-600 text-sm mt-1">Delivered multi-country ERP.</p>
@@ -490,7 +490,7 @@
       </div>
 
       <div class="flex gap-6 items-start" data-aos="fade-right" data-aos-delay="200">
-        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-full font-bold shadow-lg">3</div>
+        <div class="w-12 h-12 flex items-center justify-center bg-[#F44918] text-white rounded-full font-bold shadow-lg">3</div>
         <div>
           <h4 class="text-lg font-semibold text-gray-900">Global Clients</h4>
           <p class="text-gray-600 text-sm mt-1">Expanded internationally.</p>
@@ -498,7 +498,7 @@
       </div>
 
       <div class="flex gap-6 items-start" data-aos="fade-right" data-aos-delay="300">
-        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-full font-bold shadow-lg">4</div>
+        <div class="w-12 h-12 flex items-center justify-center bg-[#F44918] text-white rounded-full font-bold shadow-lg">4</div>
         <div>
           <h4 class="text-lg font-semibold text-gray-900">Scaling Teams</h4>
           <p class="text-gray-600 text-sm mt-1">Built engineering pods.</p>
@@ -506,7 +506,7 @@
       </div>
 
       <div class="flex gap-6 items-start" data-aos="fade-right" data-aos-delay="400">
-        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-full font-bold shadow-lg">5</div>
+        <div class="w-12 h-12 flex items-center justify-center bg-[#F44918] text-white rounded-full font-bold shadow-lg">5</div>
         <div>
           <h4 class="text-lg font-semibold text-gray-900">Trusted Partner</h4>
           <p class="text-gray-600 text-sm mt-1">Co-engineering platforms globally.</p>
@@ -520,7 +520,7 @@
 {{--  --}}
 
 {{--  --}}
-<section class="py-20 bg-gradient-to-r from-orange-500 to-orange-600 text-white relative overflow-hidden">
+<section class="py-20 bg-[#F44918] text-white relative overflow-hidden">
 
   <!-- Glow -->
   <div class="absolute -top-20 -left-20 w-96 h-96 bg-white/20 rounded-full blur-3xl"></div>
@@ -538,7 +538,7 @@
     <div class="flex flex-wrap justify-center gap-4">
 
       <a href="#"
-         class="bg-white text-orange-500 px-6 py-3 rounded-xl font-semibold shadow-lg hover:scale-105 transition">
+         class="bg-white text-[#F44918] px-6 py-3 rounded-xl font-semibold shadow-lg hover:scale-105 transition">
         Schedule a Call
       </a>
 
