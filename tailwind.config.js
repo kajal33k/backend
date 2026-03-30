@@ -10,6 +10,10 @@ export default {
         heading: ['"Space Grotesk"', 'sans-serif'],
         body: ['Inter', 'sans-serif'],
       },
+      colors: {
+        primary: '#FD5528',
+        primaryDark: '#e14a20',
+      },
     },
   },
   plugins: [],

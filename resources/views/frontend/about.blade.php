@@ -1,127 +1,295 @@
 @extends('component.main')
 @section('content')
-
-<section class="py-16 bg-gray-50">
+{{--  --}}
+<section class="py-20 bg-gradient-to-b from-gray-50 to-white">
   <div class="max-w-7xl mx-auto px-6">
-    
-    <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+    <div class="grid lg:grid-cols-2 gap-14 items-center">
 
       <!-- LEFT CONTENT -->
-      <div>
+      <div data-aos="fade-right">
 
-        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-          About Backend Coders India
+        <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mb-6 leading-tight">
+          About <span class="text-primary">Backend Coders India</span>
         </h2>
 
-        <p class="text-gray-600 mb-3">
+        <p class="text-gray-600 mb-4 leading-relaxed">
           Backend Coders India started as a small development team in 2008 with a simple mission: help businesses leverage technology to grow.
         </p>
 
-        <p class="text-gray-600 mb-3">
+        <p class="text-gray-600 mb-4 leading-relaxed">
           Over 17+ years, we've evolved into a full-service software development company serving clients globally.
         </p>
 
-        <p class="text-gray-600 mb-6">
-          From building enterprise ERP systems to launching startup MVPs, we've been at the forefront of digital transformation, helping businesses of all sizes build scalable, reliable technology solutions.
+        <p class="text-gray-600 mb-8 leading-relaxed">
+          From enterprise ERP systems to startup MVPs, we empower businesses with scalable and reliable digital solutions.
         </p>
 
         <!-- Highlights -->
-        <div class="grid grid-cols-2 gap-4 mb-6">
+        <div class="grid grid-cols-2 gap-6 mb-8">
 
-          <div class="bg-white p-4 rounded-xl shadow-sm text-center hover:shadow-md transition">
-            <h5 class="text-xl font-bold text-orange-500">17+</h5>
-            <p class="text-sm text-gray-500">Years Experience</p>
+          <div data-aos="zoom-in" data-aos-delay="100"
+               class="bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-xl hover:-translate-y-1 transition duration-300">
+            <h5 class="text-3xl font-bold text-primary">17+</h5>
+            <p class="text-sm text-gray-500 mt-1">Years Experience</p>
           </div>
 
-          <div class="bg-white p-4 rounded-xl shadow-sm text-center hover:shadow-md transition">
-            <h5 class="text-xl font-bold text-orange-500">500+</h5>
-            <p class="text-sm text-gray-500">Projects Delivered</p>
+          <div data-aos="zoom-in" data-aos-delay="200"
+               class="bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-xl hover:-translate-y-1 transition duration-300">
+            <h5 class="text-3xl font-bold text-primary">500+</h5>
+            <p class="text-sm text-gray-500 mt-1">Projects Delivered</p>
           </div>
 
         </div>
 
         <!-- Button -->
         <a href="#"
-           class="inline-block bg-orange-500 text-white px-6 py-2 rounded-lg font-semibold shadow hover:bg-orange-600 transition">
+           data-aos="fade-up"
+           class="inline-flex items-center gap-2 bg-primary text-white px-7 py-3 rounded-xl font-semibold shadow-lg hover:primary hover:scale-105 transition duration-300">
+
           Learn More
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5"
+               fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+
         </a>
 
       </div>
 
       <!-- RIGHT IMAGE -->
-      <div class="flex justify-center">
-        <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg"
+      <div class="relative" data-aos="fade-left">
+
+        <!-- Decorative background -->
+        <div class="absolute -top-6 -left-6 w-72 h-72 rounded-full blur-3xl opacity-40"></div>
+
+        <img src="{{asset('assets/images/about.png')}}"
              alt="Development Workspace"
-             class="w-full max-w-md rounded-2xl shadow-lg hover:scale-105 transition duration-500">
+             class="relative w-full  hover:scale-105 transition duration-500">
+
       </div>
 
     </div>
 
   </div>
 </section>
+{{--  --}}
 
-      <section class="px-4 py-16 md:py-20 bg-slate-50" data-aos="fade-up">
-        <div class="max-w-6xl mx-auto grid gap-8 md:grid-cols-2">
-          <article class="value-card">
-            <p class="text-[0.65rem] uppercase tracking-[0.4em] text-slate-400">Mission</p>
-            <h3 class="mt-3 text-2xl font-semibold text-slate-900">Build resilient systems together</h3>
-            <p class="mt-2 text-sm text-slate-600 leading-relaxed">We partner deeply with your product, design, and leadership teams to blueprint and ship backend platforms that scale with your strategy.</p>
-          </article>
-          <article class="value-card">
-            <p class="text-[0.65rem] uppercase tracking-[0.4em] text-slate-400">Vision</p>
-            <h3 class="mt-3 text-2xl font-semibold text-slate-900">Trusted backend engineers for ambitious teams</h3>
-            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Our ambition is to keep backend and system design elegant, collaborative, and delightful for every stakeholder.</p>
-          </article>
+
+{{--  --}}
+<section class="py-20 bg-gradient-to-b from-gray-50 to-white">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16" data-aos="fade-up">
+      <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900">
+        Our <span class="text-primary">Mission & Vision</span>
+      </h2>
+      <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+        We focus on delivering scalable solutions and building long-term value for businesses worldwide.
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- Mission Card -->
+      <div data-aos="fade-right"
+           class="relative bg-white p-10 rounded-3xl shadow-lg hover:shadow-2xl transition duration-300 group overflow-hidden">
+
+        <!-- Glow -->
+        <div class="absolute -top-8 -right-8 w-56 h-56 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
+
+        <!-- Icon -->
+        <div class="w-14 h-14 flex items-center justify-center bg-primary text-white rounded-xl mb-6 shadow-md">
+          <img src="https://img.icons8.com/?size=100&id=lEDHtWo9fVxM&format=png&color=FFFFFF" alt="">
         </div>
-      </section>
-      <section class="px-4 py-16 md:py-20" data-aos="fade-up">
-        <div class="max-w-6xl mx-auto">
-          <div class="flex items-center justify-between">
-            <p class="text-[0.7rem] uppercase tracking-[0.4em] text-primary font-semibold">Values & beliefs</p>
-            <span class="text-xs text-slate-500">Built on long-term collaboration</span>
-          </div>
-          <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            
-          <div class="value-card" data-aos="fade-up" data-aos-delay="0">
-            <span>1</span>
-            <h3 class="mt-4 text-lg font-semibold text-slate-900">Craftsmanship</h3>
-            <p class="mt-2 text-sm text-slate-500 leading-relaxed">We sculpt backend systems that stay readable, testable, and ready for handover.</p>
-          </div>
-        
-          <div class="value-card" data-aos="fade-up" data-aos-delay="70">
-            <span>2</span>
-            <h3 class="mt-4 text-lg font-semibold text-slate-900">Collaboration</h3>
-            <p class="mt-2 text-sm text-slate-500 leading-relaxed">Cross-functional pairing, open demos, and shared decision-making keep us aligned.</p>
-          </div>
-        
-          <div class="value-card" data-aos="fade-up" data-aos-delay="140">
-            <span>3</span>
-            <h3 class="mt-4 text-lg font-semibold text-slate-900">Ownership</h3>
-            <p class="mt-2 text-sm text-slate-500 leading-relaxed">Engineers own predictions, releases, and long-term outcomes�not just tickets.</p>
-          </div>
-        
-          <div class="value-card" data-aos="fade-up" data-aos-delay="210">
-            <span>4</span>
-            <h3 class="mt-4 text-lg font-semibold text-slate-900">Clarity</h3>
-            <p class="mt-2 text-sm text-slate-500 leading-relaxed">Every initiative starts with clear goals, architecture sketches, and documentation.</p>
-          </div>
-        
-          <div class="value-card" data-aos="fade-up" data-aos-delay="280">
-            <span>5</span>
-            <h3 class="mt-4 text-lg font-semibold text-slate-900">Innovation</h3>
-            <p class="mt-2 text-sm text-slate-500 leading-relaxed">We research new tooling, automation, and platform experiments every quarter.</p>
-          </div>
-        
-          <div class="value-card" data-aos="fade-up" data-aos-delay="350">
-            <span>6</span>
-            <h3 class="mt-4 text-lg font-semibold text-slate-900">Reliability</h3>
-            <p class="mt-2 text-sm text-slate-500 leading-relaxed">Ops-first rituals keep our systems observable, recoverable, and cost-conscious.</p>
-          </div>
-        
-          </div>
+
+        <p class="text-xs uppercase tracking-[0.4em] text-[#FD5528]">
+          Mission
+        </p>
+
+        <h3 class="mt-3 text-2xl md:text-3xl font-bold text-gray-900 group-hover:text-primary transition">
+          Transform Ideas Into Powerful Products
+        </h3>
+
+        <p class="mt-4 text-gray-600 leading-relaxed">
+          To help companies transform ideas into powerful software products by providing world-class development services at accessible pricing.
+        </p>
+
+      </div>
+
+      <!-- Vision Card -->
+      <div data-aos="fade-left"
+           class="relative bg-white p-10 rounded-3xl shadow-lg hover:shadow-2xl transition duration-300 group overflow-hidden">
+
+        <!-- Glow -->
+        <div class="absolute -bottom-8 -left-8 w-56 h-56 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
+
+        <!-- Icon -->
+        <div class="w-14 h-14 flex items-center justify-center bg-[#FD5528] text-white rounded-xl mb-6 shadow-md">
+          <img src="https://img.icons8.com/?size=100&id=cEcenq1dEbND&format=png&color=FFFFFF" alt="">
         </div>
-      </section>
-      <section class="px-4 py-16 md:py-20 bg-slate-50" data-aos="fade-up">
+
+        <p class="text-xs uppercase tracking-[0.4em] text-primary">
+          Vision
+        </p>
+
+        <h3 class="mt-3 text-2xl md:text-3xl font-bold text-gray-900 group-hover:text-primary transition">
+          Build the Future of Scalable Technology
+        </h3>
+
+        <p class="mt-4 text-gray-600 leading-relaxed">
+          Our vision is to become a globally trusted technology partner, empowering businesses with scalable, reliable, and innovative digital solutions.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+{{--  --}}
+
+{{--  --}}
+     <section class="py-20 bg-gradient-to-b from-gray-50 to-white">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16" data-aos="fade-up">
+      <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900">
+        Our <span class="text-orange-500">Values</span>
+      </h2>
+      <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+        The principles that drive everything we do and shape how we build impactful technology.
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div data-aos="fade-up" data-aos-delay="0"
+           class="relative bg-white p-8 rounded-3xl shadow-md hover:shadow-2xl hover:-translate-y-1 transition duration-300 group overflow-hidden">
+
+        <div class="absolute -top-6 -right-6 w-40 h-40 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
+
+        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-xl mb-5 shadow">
+          🤝
+        </div>
+
+        <h3 class="text-xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+          Collaboration
+        </h3>
+
+        <p class="mt-3 text-gray-600 text-sm leading-relaxed">
+          We work as one team with our clients, building and growing together through transparency.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div data-aos="fade-up" data-aos-delay="100"
+           class="relative bg-white p-8 rounded-3xl shadow-md hover:shadow-2xl hover:-translate-y-1 transition duration-300 group overflow-hidden">
+
+        <div class="absolute -bottom-6 -left-6 w-40 h-40 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
+
+        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-xl mb-5 shadow">
+          💡
+        </div>
+
+        <h3 class="text-xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+          Innovation
+        </h3>
+
+        <p class="mt-3 text-gray-600 text-sm leading-relaxed">
+          We constantly explore new technologies and creative approaches to stay ahead.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div data-aos="fade-up" data-aos-delay="200"
+           class="relative bg-white p-8 rounded-3xl shadow-md hover:shadow-2xl hover:-translate-y-1 transition duration-300 group overflow-hidden">
+
+        <div class="absolute -top-6 -left-6 w-40 h-40 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
+
+        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-xl mb-5 shadow">
+          ⚙️
+        </div>
+
+        <h3 class="text-xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+          Engineering Mindset
+        </h3>
+
+        <p class="mt-3 text-gray-600 text-sm leading-relaxed">
+          Clean code, scalable architecture, and best practices are at our core.
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div data-aos="fade-up" data-aos-delay="300"
+           class="relative bg-white p-8 rounded-3xl shadow-md hover:shadow-2xl hover:-translate-y-1 transition duration-300 group overflow-hidden">
+
+        <div class="absolute -bottom-6 -right-6 w-40 h-40 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
+
+        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-xl mb-5 shadow">
+          📚
+        </div>
+
+        <h3 class="text-xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+          Continuous Learning
+        </h3>
+
+        <p class="mt-3 text-gray-600 text-sm leading-relaxed">
+          Our team constantly upgrades skills and stays aligned with the latest tech trends.
+        </p>
+      </div>
+
+      <!-- Card 5 -->
+      <div data-aos="fade-up" data-aos-delay="400"
+           class="relative bg-white p-8 rounded-3xl shadow-md hover:shadow-2xl hover:-translate-y-1 transition duration-300 group overflow-hidden">
+
+        <div class="absolute -top-6 -right-6 w-40 h-40 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
+
+        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-xl mb-5 shadow">
+          🚀
+        </div>
+
+        <h3 class="text-xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+          Growth Driven
+        </h3>
+
+        <p class="mt-3 text-gray-600 text-sm leading-relaxed">
+          We focus on delivering measurable growth and long-term value to businesses.
+        </p>
+      </div>
+
+      <!-- Card 6 -->
+      <div data-aos="fade-up" data-aos-delay="500"
+           class="relative bg-white p-8 rounded-3xl shadow-md hover:shadow-2xl hover:-translate-y-1 transition duration-300 group overflow-hidden">
+
+        <div class="absolute -bottom-6 -left-6 w-40 h-40 bg-orange-100 rounded-full blur-3xl opacity-40 group-hover:scale-110 transition"></div>
+
+        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-xl mb-5 shadow">
+          🔒
+        </div>
+
+        <h3 class="text-xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+          Reliability
+        </h3>
+
+        <p class="mt-3 text-gray-600 text-sm leading-relaxed">
+          We build systems that are stable, secure, and ready for real-world challenges.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+{{--  --}}
+
+      {{-- <section class="px-4 py-16 md:py-20 bg-slate-50" data-aos="fade-up">
         <div class="max-w-6xl mx-auto grid gap-10 md:grid-cols-2">
           <div>
             <p class="text-xs uppercase tracking-[0.4em] text-slate-400">Engineering mindset</p>
@@ -228,7 +396,163 @@
             </div>
           </div>
         </div>
-      </section>
+      </section> --}}
+
+{{--  --}}
+<section class="py-20 bg-gradient-to-b from-gray-50 to-white">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+
+    <!-- LEFT -->
+    <div data-aos="fade-right">
+      <p class="text-xs uppercase tracking-[0.4em] text-gray-400">
+        Engineering Mindset
+      </p>
+
+      <h2 class="mt-4 text-3xl md:text-4xl font-extrabold text-gray-900">
+        Engineering culture meets <span class="text-orange-500">product thinking</span>
+      </h2>
+
+      <p class="mt-4 text-gray-600 leading-relaxed">
+        Pods blend architectural rigor, experimentation, and transparent reporting.
+      </p>
+
+      <ul class="mt-6 space-y-3 text-gray-600">
+        <li class="flex items-start gap-2">✅ Daily syncs with product & QA</li>
+        <li class="flex items-start gap-2">✅ Architecture reviews</li>
+        <li class="flex items-start gap-2">✅ Cross-team learning</li>
+        <li class="flex items-start gap-2">✅ Safe experiments</li>
+      </ul>
+    </div>
+
+    <!-- RIGHT CARD -->
+    <div data-aos="fade-left"
+         class="relative bg-white p-8 rounded-3xl shadow-xl hover:shadow-2xl transition group overflow-hidden">
+
+      <!-- Glow -->
+      <div class="absolute -top-8 -right-8 w-60 h-60 bg-orange-100 blur-3xl opacity-40 group-hover:scale-110 transition"></div>
+
+      <p class="text-xs uppercase tracking-[0.4em] text-gray-400">
+        Collaboration Culture
+      </p>
+
+      <h3 class="mt-3 text-2xl font-bold text-gray-900 group-hover:text-orange-500 transition">
+        We ship in close partnership
+      </h3>
+
+      <p class="mt-4 text-gray-600 leading-relaxed">
+        Engineers and product teams work together with transparency and shared ownership.
+      </p>
+
+      <div class="mt-6 bg-gray-50 p-5 rounded-xl border border-gray-200">
+        <p class="text-sm text-gray-600">
+          Co-planning, architecture guilds, and shared accountability for metrics.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+{{--  --}}
+
+{{--  --}}
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16" data-aos="fade-up">
+      <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900">
+        Our <span class="text-orange-500">Journey</span>
+      </h2>
+      <p class="text-gray-500 mt-4">
+        17+ years of building scalable backend systems
+      </p>
+    </div>
+
+    <!-- Timeline -->
+    <div class="space-y-10">
+
+      <!-- Item -->
+      <div class="flex gap-6 items-start" data-aos="fade-right">
+        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-full font-bold shadow-lg">1</div>
+        <div>
+          <h4 class="text-lg font-semibold text-gray-900">Company Founded</h4>
+          <p class="text-gray-600 text-sm mt-1">Started as backend consultancy.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-6 items-start" data-aos="fade-right" data-aos-delay="100">
+        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-full font-bold shadow-lg">2</div>
+        <div>
+          <h4 class="text-lg font-semibold text-gray-900">Enterprise Platform</h4>
+          <p class="text-gray-600 text-sm mt-1">Delivered multi-country ERP.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-6 items-start" data-aos="fade-right" data-aos-delay="200">
+        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-full font-bold shadow-lg">3</div>
+        <div>
+          <h4 class="text-lg font-semibold text-gray-900">Global Clients</h4>
+          <p class="text-gray-600 text-sm mt-1">Expanded internationally.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-6 items-start" data-aos="fade-right" data-aos-delay="300">
+        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-full font-bold shadow-lg">4</div>
+        <div>
+          <h4 class="text-lg font-semibold text-gray-900">Scaling Teams</h4>
+          <p class="text-gray-600 text-sm mt-1">Built engineering pods.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-6 items-start" data-aos="fade-right" data-aos-delay="400">
+        <div class="w-12 h-12 flex items-center justify-center bg-orange-500 text-white rounded-full font-bold shadow-lg">5</div>
+        <div>
+          <h4 class="text-lg font-semibold text-gray-900">Trusted Partner</h4>
+          <p class="text-gray-600 text-sm mt-1">Co-engineering platforms globally.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+{{--  --}}
+
+{{--  --}}
+<section class="py-20 bg-gradient-to-r from-orange-500 to-orange-600 text-white relative overflow-hidden">
+
+  <!-- Glow -->
+  <div class="absolute -top-20 -left-20 w-96 h-96 bg-white/20 rounded-full blur-3xl"></div>
+
+  <div class="max-w-7xl mx-auto px-6 text-center relative">
+
+    <h2 class="text-3xl md:text-5xl font-extrabold mb-4">
+      Let’s Build Something Amazing
+    </h2>
+
+    <p class="text-white/90 max-w-2xl mx-auto mb-8">
+      Share your idea, architecture, or roadmap — we’ll help you scale it.
+    </p>
+
+    <div class="flex flex-wrap justify-center gap-4">
+
+      <a href="#"
+         class="bg-white text-orange-500 px-6 py-3 rounded-xl font-semibold shadow-lg hover:scale-105 transition">
+        Schedule a Call
+      </a>
+
+      <a href="#"
+         class="border border-white px-6 py-3 rounded-xl font-semibold hover:bg-white/10 transition">
+        View Services
+      </a>
+
+    </div>
+
+  </div>
+</section>
+{{--  --}}
+
 
 
 

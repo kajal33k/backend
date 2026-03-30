@@ -15,16 +15,16 @@
 
       <!-- Social Icons -->
       <div class="flex gap-4 mt-6">
-        <a href="#" class="w-10 h-10 flex items-center justify-center bg-[#111] rounded-lg hover:bg-[#F9781F] transition">
+        <a href="#" class="w-10 h-10 flex items-center justify-center bg-[#111] rounded-lg hover:bg-[#FD5528] transition">
           <i class="fab fa-facebook-f text-white"></i>
         </a>
-        <a href="#" class="w-10 h-10 flex items-center justify-center bg-[#111] rounded-lg hover:bg-[#F9781F] transition">
+        <a href="#" class="w-10 h-10 flex items-center justify-center bg-[#111] rounded-lg hover:bg-[#FD5528] transition">
           <i class="fab fa-linkedin-in text-white"></i>
         </a>
-        <a href="#" class="w-10 h-10 flex items-center justify-center bg-[#111] rounded-lg hover:bg-[#F9781F] transition">
+        <a href="#" class="w-10 h-10 flex items-center justify-center bg-[#111] rounded-lg hover:bg-[#FD5528] transition">
           <i class="fab fa-instagram text-white"></i>
         </a>
-        <a href="#" class="w-10 h-10 flex items-center justify-center bg-[#111] rounded-lg hover:bg-[#F9781F] transition">
+        <a href="#" class="w-10 h-10 flex items-center justify-center bg-[#111] rounded-lg hover:bg-[#FD5528] transition">
           <i class="fab fa-twitter text-white"></i>
         </a>
       </div>
@@ -34,11 +34,11 @@
     <div>
       <h4 class="text-white font-semibold mb-4">Quick Links</h4>
       <ul class="space-y-2 text-sm">
-        <li><a href="#" class="hover:text-[#F9781F]">About Us</a></li>
-        <li><a href="#" class="hover:text-[#F9781F]">Contact Us</a></li>
-        <li><a href="#" class="hover:text-[#F9781F]">Our Services</a></li>
-        <li><a href="#" class="hover:text-[#F9781F]">Our Projects</a></li>
-        <li><a href="#" class="hover:text-[#F9781F]">Latest Blog</a></li>
+        <li><a href="#" class="hover:text-[#FD5528]">About Us</a></li>
+        <li><a href="#" class="hover:text-[#FD5528]">Contact Us</a></li>
+        <li><a href="#" class="hover:text-[#FD5528]">Our Services</a></li>
+        <li><a href="#" class="hover:text-[#FD5528]">Our Projects</a></li>
+        <li><a href="#" class="hover:text-[#FD5528]">Latest Blog</a></li>
       </ul>
     </div>
 
@@ -46,10 +46,10 @@
     <div>
       <h4 class="text-white font-semibold mb-4">Help</h4>
       <ul class="space-y-2 text-sm">
-        <li><a href="#" class="hover:text-[#F9781F]">Terms of Use</a></li>
-        <li><a href="#" class="hover:text-[#F9781F]">Privacy Policy</a></li>
-        <li><a href="#" class="hover:text-[#F9781F]">FAQs</a></li>
-        <li><a href="#" class="hover:text-[#F9781F]">Support</a></li>
+        <li><a href="#" class="hover:text-[#FD5528]">Terms of Use</a></li>
+        <li><a href="#" class="hover:text-[#FD5528]">Privacy Policy</a></li>
+        <li><a href="#" class="hover:text-[#FD5528]">FAQs</a></li>
+        <li><a href="#" class="hover:text-[#FD5528]">Support</a></li>
       </ul>
     </div>
 
@@ -59,17 +59,17 @@
 
       <ul class="space-y-3 text-sm">
         <li class="flex items-start gap-2">
-            <img src="https://img.icons8.com/?size=100&id=59830&format=png&color=fb8b1e" alt="" class="h-8 w-8">
+            <img src="https://img.icons8.com/?size=100&id=59830&format=png&color=FD5528" alt="" class="h-8 w-8">
         11/42, Krishna Nagar, Kanpur, UP 208007
         </li>
 
         <li class="flex items-center gap-2">
-        <img src="https://img.icons8.com/?size=100&id=BBf95mK0q8NH&format=png&color=fb8b1e" alt="" class="h-8 w-8">
+        <img src="https://img.icons8.com/?size=100&id=BBf95mK0q8NH&format=png&color=FD5528" alt="" class="h-8 w-8">
         +91 914 0092 133
         </li>
 
         <li class="flex items-center gap-2">
-        <img src="https://img.icons8.com/?size=100&id=6mtfF8X7F8eV&format=png&color=fb8b1e" alt="" class=" h-8 w-8">  
+        <img src="https://img.icons8.com/?size=100&id=6mtfF8X7F8eV&format=png&color=FD5528" alt="" class=" h-8 w-8">  
         info@backendcoderindia.com
         </li>
       </ul>
@@ -80,7 +80,7 @@
   <!-- Bottom -->
   <div class="mt-12 border-t border-gray-800 pt-6 text-center text-sm text-gray-500">
     © Backend Coders India Pvt. Ltd. All Rights Reserved <br>
-    <span class="text-[#F9781F]">Developed by Backend Coders India</span>
+    <span class="text-[#FD5528]">Developed by Backend Coders India</span>
   </div>
 
 </footer>
